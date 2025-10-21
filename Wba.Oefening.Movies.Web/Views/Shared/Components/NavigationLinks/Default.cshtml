@@ -1,0 +1,11 @@
+﻿@model IEnumerable<ActionLink>
+@* build the navigation *@
+
+@foreach(var actionlink in Model)
+{ 
+    <li class="nav-item">
+        <a class="nav-link text-dark" 
+           asp-controller="@actionlink.Controller" 
+           asp-action="@actionlink.Action">@actionlink.Name</a>
+    </li>
+}
